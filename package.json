@@ -1,0 +1,33 @@
+{
+  "description": "Bangladesh money calculations for developers: DPS, loan EMI, Sanchayapatra rates and income tax estimates (BDT).",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "bangladesh",
+    "bdt",
+    "dps",
+    "emi",
+    "sanchayapatra",
+    "income-tax",
+    "zakat",
+    "finance"
+  ],
+  "license": "MIT",
+  "author": "Md. Monjurol Islam",
+  "files": [
+    "src",
+    "examples"
+  ],
+  "main": "src/index.js",
+  "name": "bd-finance-toolkit",
+  "scripts": {
+    "example": "node examples/basic.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
